@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'weltkontor-99c2d9a350ff';
+const CACHE = 'weltkontor-d385481e7f0d';
 const FILES = ["./", "icon-192.png", "icon-512.png", "icon-maskable.png", "index.apple-touch-icon.png", "index.audio.position.worklet.js", "index.audio.worklet.js", "index.html", "index.icon.png", "index.js", "index.pck", "index.png", "index.wasm.bin", "LIZENZEN.txt", "manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
